@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Nexus Solutions</title>
+    <meta name="description" content="Meet the team behind Nexus Solutions — passionate engineers, designers, and strategists transforming businesses through technology.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Us - Nexus Solutions">
+    <meta property="og:description" content="Meet the team behind Nexus Solutions — passionate engineers, designers, and strategists transforming businesses through technology.">
+    <meta property="og:image" content="https://www.nexussolutions.com/assets/images/brand/og-image.jpg">
+    <meta property="og:url" content="https://www.nexussolutions.com/about.html">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Local Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-corporate-light text-slate-800 font-sans pt-20">
+
+    <!-- ==========================================
+         HEADER & NAVBAR
+    =========================================== -->
+    <header>
+        <nav id="navbar" class="fixed w-full z-50 top-0 transition-all duration-300 py-4 bg-white/95 backdrop-blur-md shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <a href="index.html" class="flex items-center gap-2">
+                            <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                            <span class="font-bold text-xl tracking-tight text-corporate-dark">Nexus Solutions</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-8 items-center">
+                        <a href="index.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Home</a>
+                        <a href="about.html" class="text-sm font-medium text-corporate-blue transition">About</a>
+                        <a href="services.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Services</a>
+                        <a href="pricing.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Pricing</a>
+                        <a href="contact.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Contact</a>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <div class="hidden md:flex items-center gap-4">
+                        <a href="contact.html" class="bg-corporate-dark hover:bg-slate-800 text-white px-5 py-2.5 rounded-lg text-sm font-medium btn-transition">
+                            Get Started
+                        </a>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-btn" class="text-slate-600 hover:text-corporate-dark focus:outline-none transition">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl absolute w-full left-0 top-full border-t border-slate-100">
+                <div class="px-4 pt-2 pb-6 space-y-1">
+                    <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Home</a>
+                    <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium text-corporate-blue bg-blue-50">About</a>
+                    <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Services</a>
+                    <a href="pricing.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Pricing</a>
+                    <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Contact</a>
+                    <div class="mt-4 px-3">
+                        <a href="contact.html" class="block w-full text-center bg-corporate-dark text-white px-5 py-3 rounded-lg text-base font-medium">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+        <section class="py-20 bg-white border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-corporate-dark mb-6">About Nexus Solutions</h1>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">
+                    We are a team of passionate engineers, designers, and strategists dedicated to transforming businesses through technology.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             VISION & MISSION SECTION
+        =========================================== -->
+        <section class="py-24 bg-corporate-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row gap-16 items-center">
+                    <div class="w-full md:w-1/2">
+                        <div class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 h-full">
+                            <div class="w-12 h-12 bg-corporate-blue/10 text-corporate-blue rounded-xl flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                            </div>
+                            <h2 class="text-2xl font-bold text-corporate-dark mb-4">Our Vision</h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                To be the global catalyst for digital innovation, empowering enterprises to operate flawlessly, scale infinitely, and create lasting value in an increasingly connected world.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 h-full">
+                            <div class="w-12 h-12 bg-corporate-emerald/10 text-corporate-emerald rounded-xl flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                            </div>
+                            <h2 class="text-2xl font-bold text-corporate-dark mb-4">Our Mission</h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                We architect, build, and deploy premium digital solutions that solve complex challenges. By bridging the gap between cutting-edge technology and business strategy, we ensure our clients stay ahead of the curve.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             OUR TEAM SECTION
+        =========================================== -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-corporate-dark mb-4">Meet Our Leadership</h2>
+                    <p class="text-slate-500 max-w-2xl mx-auto">The brilliant minds driving Nexus Solutions forward.</p>
+                </div>
+
+                <!-- 4 Column Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Team Member 1 -->
+                    <div class="group text-center">
+                        <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden bg-slate-100 shadow-md">
+                            <img src="assets/images/team/member-1.jpg" alt="Sarah Jenkins" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold text-corporate-dark">Sarah Jenkins</h3>
+                        <p class="text-sm font-medium text-corporate-blue mb-3">Chief Executive Officer</p>
+                        <p class="text-sm text-slate-500 line-clamp-2">Former VP of Engineering with 15 years in enterprise tech.</p>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="group text-center">
+                        <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden bg-slate-100 shadow-md">
+                            <img src="assets/images/team/member-2.jpg" alt="Michael Chen" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold text-corporate-dark">Michael Chen</h3>
+                        <p class="text-sm font-medium text-corporate-blue mb-3">Chief Technology Officer</p>
+                        <p class="text-sm text-slate-500 line-clamp-2">Pioneer in scalable cloud architecture and AI integration.</p>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="group text-center">
+                        <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden bg-slate-100 shadow-md">
+                            <img src="assets/images/team/member-3.jpg" alt="Elena Rodriguez" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold text-corporate-dark">Elena Rodriguez</h3>
+                        <p class="text-sm font-medium text-corporate-blue mb-3">Head of Design</p>
+                        <p class="text-sm text-slate-500 line-clamp-2">Award-winning product designer focused on human-centric UI/UX.</p>
+                    </div>
+
+                    <!-- Team Member 4 -->
+                    <div class="group text-center">
+                        <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden bg-slate-100 shadow-md">
+                            <img src="assets/images/team/member-4.jpg" alt="David Kim" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h3 class="text-xl font-bold text-corporate-dark">David Kim</h3>
+                        <p class="text-sm font-medium text-corporate-blue mb-3">VP of Operations</p>
+                        <p class="text-sm text-slate-500 line-clamp-2">Expert in agile methodologies and global team scaling.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER SECTION
+    =========================================== -->
+    <footer class="bg-white pt-16 pb-8 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                        <span class="font-bold text-xl text-corporate-dark">Nexus</span>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                        Empowering innovation for today's enterprises through cutting-edge technology and design.
+                    </p>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Solutions</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cloud Infrastructure</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Data Analytics</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Product Development</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">About Us</a></li>
+                        <li><a href="careers.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Careers</a></li>
+                        <li><a href="blog.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Blog</a></li>
+                        <li><a href="contact.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="privacy.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    &copy; <span id="year"></span> Nexus Solutions. All rights reserved.
+                </p>
+                
+                <!-- Social Icons -->
+                <div class="flex space-x-4">
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">Twitter</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/></svg>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">LinkedIn</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

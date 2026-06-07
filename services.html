@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Nexus Solutions</title>
+    <meta name="description" content="Explore Nexus Solutions' full suite of services: digital strategy, cloud infrastructure, cybersecurity, AI analytics, and product development.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Services - Nexus Solutions">
+    <meta property="og:description" content="Explore Nexus Solutions' full suite of services: digital strategy, cloud infrastructure, cybersecurity, AI analytics, and product development.">
+    <meta property="og:image" content="https://www.nexussolutions.com/assets/images/brand/og-image.jpg">
+    <meta property="og:url" content="https://www.nexussolutions.com/services.html">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Local Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-corporate-light text-slate-800 font-sans pt-20">
+
+    <!-- ==========================================
+         HEADER & NAVBAR
+    =========================================== -->
+    <header>
+        <nav id="navbar" class="fixed w-full z-50 top-0 transition-all duration-300 py-4 bg-white/95 backdrop-blur-md shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <a href="index.html" class="flex items-center gap-2">
+                            <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                            <span class="font-bold text-xl tracking-tight text-corporate-dark">Nexus Solutions</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-8 items-center">
+                        <a href="index.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Home</a>
+                        <a href="about.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">About</a>
+                        <a href="services.html" class="text-sm font-medium text-corporate-blue transition">Services</a>
+                        <a href="pricing.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Pricing</a>
+                        <a href="contact.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Contact</a>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <div class="hidden md:flex items-center gap-4">
+                        <a href="contact.html" class="bg-corporate-dark hover:bg-slate-800 text-white px-5 py-2.5 rounded-lg text-sm font-medium btn-transition">
+                            Get Started
+                        </a>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-btn" class="text-slate-600 hover:text-corporate-dark focus:outline-none transition">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl absolute w-full left-0 top-full border-t border-slate-100">
+                <div class="px-4 pt-2 pb-6 space-y-1">
+                    <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Home</a>
+                    <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">About</a>
+                    <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-corporate-blue bg-blue-50">Services</a>
+                    <a href="pricing.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Pricing</a>
+                    <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Contact</a>
+                    <div class="mt-4 px-3">
+                        <a href="contact.html" class="block w-full text-center bg-corporate-dark text-white px-5 py-3 rounded-lg text-base font-medium">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+        <section class="py-20 bg-white border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-corporate-dark mb-6">Our Services</h1>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">
+                    Deep dive into our comprehensive suite of solutions designed to accelerate your digital transformation journey and empower your enterprise.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ZIGZAG LAYOUT SECTION
+        =========================================== -->
+        <section class="py-24 bg-corporate-light overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
+                
+                <!-- Service 1: Digital Strategy -->
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-1/2">
+                        <div class="w-full aspect-video bg-slate-200 rounded-2xl overflow-hidden shadow-lg border border-slate-100 flex items-center justify-center relative group">
+                            <img src="assets/images/features/service-1.jpg" alt="Digital Strategy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-corporate-blue/40 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="w-12 h-12 bg-corporate-blue/10 rounded-xl flex items-center justify-center mb-6 text-corporate-blue">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-bold text-corporate-dark mb-4">Digital Strategy & Consulting</h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            We don't just build technology; we align it with your business objectives. Our strategic consulting services help you navigate the complexities of digital transformation, ensuring every investment drives measurable ROI.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-emerald mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Digital Maturity Assessment</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-emerald mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Technology Roadmapping</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-emerald mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Innovation Workshops</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2: Cloud Infrastructure (Reversed) -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-1/2">
+                        <div class="w-full aspect-video bg-slate-200 rounded-2xl overflow-hidden shadow-lg border border-slate-100 flex items-center justify-center relative group">
+                            <img src="assets/images/features/service-2.jpg" alt="Cloud Infrastructure" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-tl from-corporate-emerald/40 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="w-12 h-12 bg-corporate-emerald/10 rounded-xl flex items-center justify-center mb-6 text-corporate-emerald">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-bold text-corporate-dark mb-4">Cloud Infrastructure</h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Migrate, modernize, and manage your infrastructure with confidence. We design secure, scalable, and highly available cloud environments on AWS, Azure, and Google Cloud tailored to your workload demands.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-blue mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Cloud Migration Services</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-blue mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Serverless Architecture</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-corporate-blue mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">DevOps & CI/CD Pipelines</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3: Cybersecurity -->
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-1/2">
+                        <div class="w-full aspect-video bg-slate-200 rounded-2xl overflow-hidden shadow-lg border border-slate-100 flex items-center justify-center relative group">
+                            <img src="assets/images/features/service-3.jpg" alt="Cybersecurity" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-rose-500/40 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="w-12 h-12 bg-rose-50 rounded-xl flex items-center justify-center mb-6 text-rose-500">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-bold text-corporate-dark mb-4">Enterprise Cybersecurity</h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Protect your most valuable assets with our comprehensive cybersecurity frameworks. We offer advanced threat detection, proactive vulnerability management, and robust compliance strategies.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-rose-500 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Zero Trust Implementation</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-rose-500 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Penetration Testing & Audits</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 4: AI & Data (Reversed) -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-1/2">
+                        <div class="w-full aspect-video bg-slate-200 rounded-2xl overflow-hidden shadow-lg border border-slate-100 flex items-center justify-center relative group">
+                            <img src="assets/images/features/service-4.jpg" alt="AI & Data" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-tl from-indigo-500/40 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 text-indigo-600">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-bold text-corporate-dark mb-4">AI & Data Analytics</h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Turn your vast amounts of data into actionable business intelligence. We build custom machine learning models and data pipelines that uncover hidden patterns and drive predictive decision-making.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-indigo-600 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Predictive Modeling & Forecasting</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-indigo-600 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Natural Language Processing (NLP)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 5: Product Development -->
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-1/2">
+                        <div class="w-full aspect-video bg-slate-200 rounded-2xl overflow-hidden shadow-lg border border-slate-100 flex items-center justify-center relative group">
+                            <img src="assets/images/features/service-5.jpg" alt="Product Development" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-amber-500/40 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mb-6 text-amber-500">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-bold text-corporate-dark mb-4">Product Development</h2>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            From conceptualization to deployment, we build robust web and mobile applications that are scalable, maintainable, and designed with a deep understanding of human-computer interaction.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-500 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Custom Web & Mobile Apps</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-500 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span class="text-slate-600">Enterprise SaaS Architecture</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER SECTION
+    =========================================== -->
+    <footer class="bg-white pt-16 pb-8 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                        <span class="font-bold text-xl text-corporate-dark">Nexus</span>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                        Empowering innovation for today's enterprises through cutting-edge technology and design.
+                    </p>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Solutions</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cloud Infrastructure</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Data Analytics</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Product Development</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">About Us</a></li>
+                        <li><a href="careers.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Careers</a></li>
+                        <li><a href="blog.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Blog</a></li>
+                        <li><a href="contact.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="privacy.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    &copy; <span id="year"></span> Nexus Solutions. All rights reserved.
+                </p>
+                
+                <!-- Social Icons -->
+                <div class="flex space-x-4">
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">Twitter</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/></svg>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">LinkedIn</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Nexus Solutions</title>
+    <meta name="description" content="Insights, trends, and expert perspectives on enterprise technology from the Nexus Solutions team.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Blog - Nexus Solutions">
+    <meta property="og:description" content="Insights, trends, and expert perspectives on enterprise technology from the Nexus Solutions team.">
+    <meta property="og:image" content="https://www.nexussolutions.com/assets/images/brand/og-image.jpg">
+    <meta property="og:url" content="https://www.nexussolutions.com/blog.html">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Local Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-corporate-light text-slate-800 font-sans pt-20">
+
+    <!-- ==========================================
+         HEADER & NAVBAR
+    =========================================== -->
+    <header>
+        <nav id="navbar" class="fixed w-full z-50 top-0 transition-all duration-300 py-4 bg-white/95 backdrop-blur-md shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2">
+                        <a href="index.html" class="flex items-center gap-2">
+                            <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                            <span class="font-bold text-xl tracking-tight text-corporate-dark">Nexus Solutions</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-8 items-center">
+                        <a href="index.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Home</a>
+                        <a href="about.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">About</a>
+                        <a href="services.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Services</a>
+                        <a href="pricing.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Pricing</a>
+                        <a href="contact.html" class="text-sm font-medium text-slate-600 hover:text-corporate-blue transition">Contact</a>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <div class="hidden md:flex items-center gap-4">
+                        <a href="contact.html" class="bg-corporate-dark hover:bg-slate-800 text-white px-5 py-2.5 rounded-lg text-sm font-medium btn-transition">
+                            Get Started
+                        </a>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-btn" class="text-slate-600 hover:text-corporate-dark focus:outline-none transition">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl absolute w-full left-0 top-full border-t border-slate-100">
+                <div class="px-4 pt-2 pb-6 space-y-1">
+                    <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Home</a>
+                    <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">About</a>
+                    <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Services</a>
+                    <a href="pricing.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Pricing</a>
+                    <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-corporate-blue hover:bg-slate-50">Contact</a>
+                    <div class="mt-4 px-3">
+                        <a href="contact.html" class="block w-full text-center bg-corporate-dark text-white px-5 py-3 rounded-lg text-base font-medium">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             HERO SECTION & SEARCH
+        =========================================== -->
+        <section class="py-20 bg-white border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-corporate-dark mb-6">Nexus Blog</h1>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto mb-10">
+                    Insights, trends, and expert perspectives on enterprise technology, cloud, and digital transformation.
+                </p>
+                
+                <!-- Search and Filter -->
+                <div class="max-w-3xl mx-auto">
+                    <form class="relative flex items-center mb-8" onsubmit="return false;">
+                        <svg class="absolute left-4 w-5 h-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                        <input type="text" placeholder="Search articles..." class="w-full pl-12 pr-4 py-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-corporate-blue/50 focus:border-corporate-blue transition bg-slate-50 shadow-sm text-slate-800">
+                        <button type="submit" class="absolute right-2 bg-corporate-blue hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium btn-transition">Search</button>
+                    </form>
+                    
+                    <!-- Category Filter -->
+                    <div id="blog-filters" class="flex flex-wrap justify-center gap-2">
+                        <button data-filter="all" class="px-5 py-2 rounded-full text-sm font-medium bg-corporate-dark text-white shadow-sm transition">All</button>
+                        <button data-filter="tech" class="px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 border border-slate-200 hover:border-corporate-blue hover:text-corporate-blue shadow-sm transition">Tech</button>
+                        <button data-filter="business" class="px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 border border-slate-200 hover:border-corporate-blue hover:text-corporate-blue shadow-sm transition">Business</button>
+                        <button data-filter="tips" class="px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 border border-slate-200 hover:border-corporate-blue hover:text-corporate-blue shadow-sm transition">Tips</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             FEATURED POST
+        =========================================== -->
+        <section id="featured-section" data-category="tech" class="py-16 bg-corporate-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl font-bold text-corporate-dark mb-8">Featured Article</h2>
+                
+                <div class="reveal bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group grid grid-cols-1 lg:grid-cols-2">
+                    <div class="aspect-video lg:aspect-auto lg:h-full overflow-hidden">
+                        <img src="assets/images/features/service-1.jpg" alt="Featured Post" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="p-8 md:p-12 flex flex-col justify-center">
+                        <span class="inline-block self-start text-xs font-semibold text-corporate-blue bg-blue-50 px-3 py-1 rounded-full mb-4">Tech</span>
+                        <h3 class="text-2xl md:text-3xl font-bold text-corporate-dark mb-4 leading-tight group-hover:text-corporate-blue transition">The Future of Enterprise Cloud: Multi-Cloud Strategies That Actually Work</h3>
+                        <p class="text-slate-500 mb-8 leading-relaxed text-lg">As enterprises scale, single-cloud dependency becomes a liability. We break down how Fortune 500 companies are engineering resilient multi-cloud architectures that cut costs by up to 40%.</p>
+                        
+                        <div class="flex items-center justify-between mt-auto">
+                            <div class="flex items-center gap-3">
+                                <img src="assets/images/team/member-1.jpg" alt="Sarah Chen" class="w-10 h-10 rounded-full object-cover">
+                                <div>
+                                    <p class="text-sm font-bold text-corporate-dark">Sarah Chen</p>
+                                    <p class="text-xs text-slate-500">June 2, 2026</p>
+                                </div>
+                            </div>
+                            <a href="#" class="inline-flex items-center justify-center bg-corporate-light hover:bg-corporate-blue hover:text-white text-corporate-blue p-3 rounded-full transition shadow-sm">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ARTICLE GRID
+        =========================================== -->
+        <section class="py-16 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl font-bold text-corporate-dark mb-10">Latest Articles</h2>
+                
+                <div id="article-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Article 1 -->
+                    <article data-category="tech" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/features/service-2.jpg" alt="Zero Trust Security" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full mb-3">Tech</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">Zero Trust Is Not a Product — It's an Architecture</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">Most vendors sell "Zero Trust" as a checkbox. Here's what a genuine Zero Trust implementation actually looks like end-to-end.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">Marcus Reid</span>
+                                <span class="text-xs text-slate-400">May 28, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article data-category="business" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/features/service-3.jpg" alt="LLMs in Enterprise" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-corporate-blue bg-blue-50 px-2.5 py-1 rounded-full mb-3">Business</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">Deploying LLMs in Enterprise: What No One Tells You</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">From data privacy to latency budgets — the practical realities of running large language models in regulated industries.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">Aisha Kamara</span>
+                                <span class="text-xs text-slate-400">May 21, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article data-category="business" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/features/service-4.jpg" alt="Product Led Growth" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-rose-500 bg-rose-50 px-2.5 py-1 rounded-full mb-3">Business</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">Product-Led Growth Isn't Just for Startups Anymore</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">Enterprise software companies are increasingly adopting PLG motions — here's how to do it without cannibalizing your sales team.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">James Park</span>
+                                <span class="text-xs text-slate-400">May 14, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article data-category="tips" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/features/service-5.jpg" alt="Incident Response" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-amber-500 bg-amber-50 px-2.5 py-1 rounded-full mb-3">Tips</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">The 72-Hour Incident Response Playbook</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">When a breach happens, the first 72 hours are critical. Our incident response framework used across 50+ engagements.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">Marcus Reid</span>
+                                <span class="text-xs text-slate-400">May 7, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Article 5 -->
+                    <article data-category="business" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden bg-slate-100 flex items-center justify-center">
+                            <img src="assets/images/team/member-2.jpg" alt="Digital Transformation ROI" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-80 mix-blend-multiply">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-corporate-blue bg-blue-50 px-2.5 py-1 rounded-full mb-3">Business</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">Measuring Digital Transformation ROI: A CFO's Framework</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">Digital transformation budgets are under scrutiny. Here's how to build a measurement framework that speaks the language of the boardroom.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">Sarah Chen</span>
+                                <span class="text-xs text-slate-400">Apr 30, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article data-category="tech" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                        <div class="aspect-video overflow-hidden">
+                            <img src="assets/images/team/member-3.jpg" alt="Data Mesh" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="inline-block self-start text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full mb-3">Tech</span>
+                            <h3 class="text-xl font-bold text-corporate-dark mb-3 leading-snug group-hover:text-corporate-blue transition">Building a Data Mesh for the Modern Enterprise</h3>
+                            <p class="text-sm text-slate-500 mb-6 line-clamp-3 flex-grow">Data mesh decentralizes ownership while maintaining governance. A deep-dive into architecting domain-oriented data products at scale.</p>
+                            <div class="flex items-center justify-between border-t border-slate-50 pt-4 mt-auto">
+                                <span class="text-xs font-medium text-slate-800">Aisha Kamara</span>
+                                <span class="text-xs text-slate-400">Apr 22, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- ==========================================
+                     PAGINATION
+                =========================================== -->
+                <div class="mt-16 flex justify-center items-center gap-2">
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-400 cursor-not-allowed bg-slate-50" disabled>
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg bg-corporate-blue text-white font-medium shadow-sm shadow-blue-500/20">1</button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-corporate-blue hover:text-corporate-blue transition font-medium bg-white">2</button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-corporate-blue hover:text-corporate-blue transition font-medium bg-white">3</button>
+                    <span class="text-slate-400 px-1">...</span>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-corporate-blue hover:text-corporate-blue transition font-medium bg-white">8</button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:border-corporate-blue hover:text-corporate-blue transition bg-white">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER SECTION
+    =========================================== -->
+    <footer class="bg-white pt-16 pb-8 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg viewBox="0 0 32 32" class="w-8 h-8 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#0052CC"/><path d="M8 24V8l5 0 7 10V8h4v16h-5L12 14v10H8z" fill="white"/></svg>
+                        <span class="font-bold text-xl text-corporate-dark">Nexus</span>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                        Empowering innovation for today's enterprises through cutting-edge technology and design.
+                    </p>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Solutions</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cloud Infrastructure</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Data Analytics</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cybersecurity</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Product Development</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">About Us</a></li>
+                        <li><a href="careers.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Careers</a></li>
+                        <li><a href="blog.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Blog</a></li>
+                        <li><a href="contact.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-corporate-dark mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="privacy.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="text-sm text-slate-500 hover:text-corporate-blue transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    &copy; <span id="year"></span> Nexus Solutions. All rights reserved.
+                </p>
+                
+                <!-- Social Icons -->
+                <div class="flex space-x-4">
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">Twitter</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/></svg>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-corporate-blue transition">
+                        <span class="sr-only">LinkedIn</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        const blogFilters = document.getElementById('blog-filters');
+        const featuredSection = document.getElementById('featured-section');
+        const articles = document.querySelectorAll('#article-grid article[data-category]');
+
+        blogFilters.addEventListener('click', function(e) {
+            const btn = e.target.closest('button[data-filter]');
+            if (!btn) return;
+            const filter = btn.dataset.filter;
+
+            // Update active button style
+            blogFilters.querySelectorAll('button').forEach(b => {
+                b.className = 'px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 border border-slate-200 hover:border-corporate-blue hover:text-corporate-blue shadow-sm transition';
+            });
+            btn.className = 'px-5 py-2 rounded-full text-sm font-medium bg-corporate-dark text-white shadow-sm transition';
+
+            // Show/hide featured section
+            featuredSection.style.display = (filter === 'all' || filter === featuredSection.dataset.category) ? '' : 'none';
+
+            // Show/hide articles
+            articles.forEach(article => {
+                article.style.display = (filter === 'all' || article.dataset.category === filter) ? '' : 'none';
+            });
+        });
+    </script>
+</body>
+</html>
